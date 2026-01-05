@@ -1,0 +1,218 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f1f5f9;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar{
+width:230px;
+height:100vh;
+position:fixed;
+left:0;
+top:0;
+background:linear-gradient(180deg,#1d3557,#457b9d);
+padding:20px;
+color:white;
+transition:.3s;
+z-index:1000;
+}
+
+.sidebar.active{
+left:0;
+}
+
+/* PROFILE */
+.profile{
+text-align:center;
+margin-bottom:30px;
+}
+
+.profile i{
+font-size:50px;
+display:block;
+margin-bottom:8px;
+}
+
+.profile span{
+font-weight:bold;
+}
+
+/* MENU */
+.menu{
+display:flex;
+align-items:center;
+gap:10px;
+color:white;
+text-decoration:none;
+padding:12px;
+margin-bottom:10px;
+border-radius:8px;
+transition:.3s;
+}
+
+.menu:hover,
+.menu.active{
+background:rgba(255,255,255,.2);
+}
+
+/* LOGOUT */
+.logout{
+display:block;
+margin-top:30px;
+padding:12px;
+background:#e63946;
+border-radius:8px;
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+.logout:hover{
+background:#b71c1c;
+}
+
+/* TOGGLE BUTTON */
+.toggle-btn{
+position:fixed;
+top:15px;
+left:15px;
+background:#1d3557;
+border:none;
+color:white;
+padding:10px 12px;
+border-radius:8px;
+cursor:pointer;
+z-index:1100;
+display:none;
+}
+
+/* ================= CONTENT ================= */
+.content{
+margin-left:230px;
+padding:20px;
+transition:.3s;
+}
+
+.container{
+max-width:1100px;
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 8px 15px rgba(0,0,0,.15);
+}
+
+/* JUDUL */
+h2{
+color:#1d3557;
+margin-bottom:20px;
+text-align:center;
+}
+
+/* CARD */
+.card{
+background:#f8fafc;
+padding:15px;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+/* FORM */
+input[type=text],
+input[type=file]{
+width:100%;
+padding:12px;
+border-radius:8px;
+border:1px solid #ddd;
+margin-bottom:10px;
+font-size:15px;
+}
+
+/* BUTTON */
+button{
+padding:10px;
+border:none;
+border-radius:8px;
+background:#457b9d;
+color:white;
+cursor:pointer;
+font-weight:bold;
+transition:.3s;
+}
+
+button:hover{
+background:#1d3557;
+}
+
+/* NOTIF */
+.notif{
+margin:10px 0;
+color:green;
+font-weight:bold;
+text-align:center;
+}
+
+/* ================= TABLE ================= */
+.table-card{
+margin-top:15px;
+overflow-x:auto;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th{
+background:#1d3557;
+color:white;
+padding:12px;
+}
+
+td{
+padding:10px;
+border-bottom:1px solid #ddd;
+}
+
+/* HAPUS */
+.hapus{
+background:#e63946;
+color:white;
+padding:6px 10px;
+border-radius:6px;
+text-decoration:none;
+}
+
+.hapus:hover{
+background:#b71c1c;
+}
+
+/* ================= MOBILE ================= */
+@media(max-width:768px){
+
+.toggle-btn{
+display:block;
+}
+
+.sidebar{
+left:-230px;
+}
+
+.sidebar.active{
+left:0;
+}
+
+.content{
+margin-left:0;
+padding-top:70px;
+}
+
+.container{
+border-radius:10px;
+}
+}

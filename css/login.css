@@ -1,0 +1,87 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* BODY BACKGROUND */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d3557, #457b9d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* LOGIN CARD */
+.login-box {
+    width: 330px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* TITLE */
+.login-box h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1d3557;
+}
+
+/* LABEL */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    margin-top: 5px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: .3s;
+}
+
+/* INPUT FOCUS */
+input:focus {
+    border-color: #457b9d;
+    box-shadow: 0 0 5px rgba(69,123,157,0.4);
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    margin-top: 18px;
+    background: #457b9d;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    background: #1d3557;
+    transform: scale(1.05);
+}
+
+/* ERROR MESSAGE */
+.error {
+    background: #e63946;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}

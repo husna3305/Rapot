@@ -1,0 +1,159 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#f1f5f9;
+}
+
+/* SIDEBAR */
+.sidebar{
+width:230px;
+height:100vh;
+position:fixed;
+background:linear-gradient(180deg,#1d3557,#457b9d);
+color:white;
+padding:20px;
+transition:.3s;
+}
+
+.sidebar.hide{
+margin-left:-230px;
+}
+
+.sidebar h2{
+text-align:center;
+margin-bottom:25px;
+}
+
+.sidebar a{
+display:block;
+color:white;
+text-decoration:none;
+padding:12px;
+border-radius:8px;
+margin-bottom:10px;
+transition:.3s;
+}
+
+.sidebar a:hover,.sidebar .active{
+background:rgba(255,255,255,.2);
+}
+
+.logout{
+background:#e63946;
+}
+
+.logout:hover{
+background:#b71c1c;
+}
+
+/* CONTENT */
+.content{
+margin-left:230px;
+padding:20px;
+transition:.3s;
+}
+
+.sidebar.hide ~ .content{
+margin-left:0;
+}
+
+/* TOPBAR */
+.topbar{
+background:white;
+padding:15px;
+border-radius:12px;
+box-shadow:0 5px 10px rgba(0,0,0,.1);
+margin-bottom:10px;
+display:flex;
+gap:15px;
+align-items:center;
+}
+
+.topbar button{
+border:none;
+background:#1d3557;
+color:white;
+padding:8px 12px;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* CARD */
+.container{
+margin-top:15px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 5px 12px rgba(0,0,0,.1);
+}
+
+/* INPUT */
+input[type=text]{
+width:100%;
+padding:12px;
+border-radius:8px;
+border:1px solid #ddd;
+margin-bottom:15px;
+}
+
+/* TABLE */
+.table-card{
+overflow-x:auto;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table th{
+background:#1d3557;
+color:white;
+padding:10px;
+}
+
+table td{
+padding:10px;
+border-bottom:1px solid #ddd;
+}
+
+/* NILAI */
+.nilai{
+width:70px;
+padding:7px;
+border-radius:6px;
+border:1px solid #ccc;
+text-align:center;
+}
+
+/* BUTTON */
+.btn{
+width:100%;
+margin-top:15px;
+padding:12px;
+border:none;
+border-radius:8px;
+background:#457b9d;
+color:white;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:#1d3557;
+}
+
+/* MOBILE */
+@media(max-width:700px){
+.cards{
+grid-template-columns:1fr;
+}
+}
